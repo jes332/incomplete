@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>About — Jessie H. Lumen</title>
+    <meta
+      name="description"
+      content="Learn more about Jessie H. Lumen, a BSIT student passionate about programming."
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">Jessie<span>.</span></a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="education.html">Education</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="icon-btn theme-toggle"
+            data-theme-toggle
+            aria-label="Toggle theme"
+          >
+            <svg
+              class="moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg
+              class="sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
+              />
+            </svg>
+          </button>
+          <button
+            class="icon-btn hamburger"
+            data-hamburger
+            aria-label="Open menu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <header class="page-header reveal">
+          <h1>About Me</h1>
+          <p>
+            Hello! I'm Jessie, a passionate BSIT student with a keen interest in
+            technology and programming.
+          </p>
+        </header>
+        <section class="about-grid">
+          <div class="profile-frame reveal">
+            <img
+              src="images/profile.jpg"
+              alt="Jessie H. Lumen"
+              onerror="
+                this.style.background = 'var(--accent-soft)';
+                this.alt = 'Add your photo at images/profile.jpg';
+              "
+            />
+          </div>
+          <div class="about-text reveal">
+            <h2>Hello, I'm Jessie 👋</h2>
+            <p>
+              I'm a BSIT student passionate about technology and programming.
+              I'm currently learning
+              <strong>Java, HTML, CSS, and JavaScript</strong> to grow my skills
+              in software and web development.
+            </p>
+            <p>
+              I enjoy building small projects and solving programming problems
+              as part of my learning journey. From console-based Java programs
+              to my first responsive websites, every project teaches me
+              something new.
+            </p>
+            <p>
+              My goal is to become a skilled developer who can turn ideas into
+              useful, well-designed software — and to keep improving my
+              technical and creative abilities every day.
+            </p>
+            <div class="hero-actions" style="margin-top: 1.5rem">
+              <a class="btn btn-primary" href="assets/My-CV.docx" download
+                >⬇ Download CV</a
+              >
+              <a class="btn btn-outline" href="contact.html">Get in touch</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        © <span data-year></span> Jessie H. Lumen — Built with HTML, CSS &amp;
+        JavaScript.
+      </div>
+    </footer>
+    <button class="icon-btn to-top" data-to-top aria-label="Back to top">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M18 15l-6-6-6 6" />
+      </svg>
+    </button>
+  </body>
+</html>
